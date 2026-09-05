@@ -13,6 +13,7 @@ __pycache__/
 .shots/
 .venv/
 web/dist/
+web/tsconfig.tsbuildinfo
 .web.log
 web/node_modules/
 .env
