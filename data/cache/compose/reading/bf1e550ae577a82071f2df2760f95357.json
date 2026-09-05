@@ -1,0 +1,40 @@
+{
+ "reading": "Envy and the evil eye are named directly, not explained away. The Prophet is told to seek refuge from the whisperer who lurks, from the temptations of devils, and specifically from an envier when they envy. The response isn't to fight envy itself but to turn to God against it.",
+ "passages": [
+  {
+   "id": "114:1",
+   "move": "Opens the appeal for protection",
+   "why": "Sets the frame of seeking refuge before naming what the refuge is from."
+  },
+  {
+   "id": "114:4",
+   "move": "Names the lurking whisperer",
+   "why": "Identifies a hidden, insinuating harm that parallels how envy works unseen."
+  },
+  {
+   "id": "23:97-98",
+   "move": "Extends refuge to devils' temptations",
+   "why": "Widens the request for protection to include nearness of harmful influence, not just the harm itself."
+  },
+  {
+   "id": "113:4-5",
+   "move": "Names envy explicitly",
+   "why": "States directly the evil of an envier at the moment of envying, the clearest answer to the question."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "19:18",
+   "note": "A refuge-seeking line but aimed at a specific threatening figure, not envy or the eye."
+  },
+  {
+   "id": "21:42",
+   "note": "About divine protection generally, not tied to envy or evil eye."
+  },
+  {
+   "id": "63:4",
+   "note": "Describes hypocrites' appearance impressing others, related to envy's occasion but not naming it."
+  }
+ ],
+ "confidence": 4
+}

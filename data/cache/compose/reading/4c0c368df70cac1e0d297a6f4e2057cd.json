@@ -1,0 +1,40 @@
+{
+ "reading": "Death itself is certain, promised to every soul, and it leads somewhere: back to God. Then comes a second event, the Trumpet, when the dead rise and stand looking on. Every record is opened, deeds are weighed, and nothing is hidden. What follows is either escape from the Fire or entry into it.",
+ "passages": [
+  {
+   "id": "21:35",
+   "move": "names death as certain and a test",
+   "why": "States plainly that death comes to everyone and frames life before it as trial leading back to God."
+  },
+  {
+   "id": "39:68-69",
+   "move": "describes the resurrection itself",
+   "why": "Shows the sequence after death: the Trumpet, collapse, rising again, and judgment laid open."
+  },
+  {
+   "id": "99:6-8",
+   "move": "shows deeds being seen",
+   "why": "Describes people scattering to see even the smallest of their acts made visible, the direct outcome of the record being opened."
+  },
+  {
+   "id": "3:185",
+   "move": "names the final outcome",
+   "why": "States the actual stakes after death: reward paid in full, and the difference between being spared the Fire or entering Paradise."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "78:18",
+   "note": "names the Trumpet and the crowds but gives no outcome, so it duplicates a beat already covered more fully."
+  },
+  {
+   "id": "7:8",
+   "note": "about the weighing being just, but too narrow on its own without the surrounding sequence."
+  },
+  {
+   "id": "14:17",
+   "note": "vivid punishment scene but describes suffering in detail rather than answering what happens after death generally."
+  }
+ ],
+ "confidence": 4
+}

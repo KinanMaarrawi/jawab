@@ -1,0 +1,15 @@
+# Install (AMD GPU via ROCm — the dev box has an RX 9070 XT / gfx1201):
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/rocm7.2
+# CPU-only alternative:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+# NVIDIA: drop the extra index; the default PyPI torch bundles CUDA.
+sentence-transformers
+umap-learn
+fastapi
+uvicorn[standard]
+pandas
+scikit-learn
+numpy
+requests
+python-dotenv
+anthropic

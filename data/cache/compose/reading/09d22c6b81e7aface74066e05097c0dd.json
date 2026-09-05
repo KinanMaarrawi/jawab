@@ -1,0 +1,40 @@
+{
+ "reading": "Trust starts with belief. Once you believe, trust isn't optional — it's what belief looks like when things get hard. Moses tells his people this, then others explain why: because God has guided them, they can endure harm without giving in. The instruction gets practical — overlook what hurts you, trust anyway. And the promise: whoever trusts is provided for, sufficient, because God's plans always land.",
+ "passages": [
+  {
+   "id": "10:84",
+   "move": "Ties trust to belief",
+   "why": "Moses states plainly that trust follows from believing, making it the natural next step rather than a separate task."
+  },
+  {
+   "id": "14:12",
+   "move": "Gives the reasoning",
+   "why": "Names the logic — guidance already given, harm already survivable — as grounds for why trust makes sense."
+  },
+  {
+   "id": "33:48",
+   "move": "Turns it into action",
+   "why": "Shows what trusting looks like in practice: overlook the hurt, don't yield, and let that be enough."
+  },
+  {
+   "id": "65:3",
+   "move": "States the payoff",
+   "why": "Closes with the promise that trust is met with provision and that God's will reaches its end regardless."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "64:13",
+   "note": "Restates the same command about trust without adding a new angle beyond the ones already included."
+  },
+  {
+   "id": "3:160",
+   "note": "Frames trust around battle outcomes specifically, narrower than the general question asked."
+  },
+  {
+   "id": "4:132",
+   "note": "Names God's ownership of everything as grounds for sufficiency, but too abstract to add a distinct step."
+  }
+ ],
+ "confidence": 4
+}

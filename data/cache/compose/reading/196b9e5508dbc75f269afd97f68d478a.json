@@ -1,0 +1,40 @@
+{
+ "reading": "Forgiving someone doesn't erase what happened, but the Quran keeps this in a different register than settling the score. It says paying an evil back in kind is allowed, but pardon and repair carry their own reward, held with God, not tracked between people. Answering harm with what is best is named directly. And holding onto that patience, choosing to forgive anyway, is called a real strength.",
+ "passages": [
+  {
+   "id": "23:96",
+   "move": "names the harder response",
+   "why": "States plainly the instruction to meet evil with what is best, before anything about reward."
+  },
+  {
+   "id": "42:40",
+   "move": "separates repayment from pardon",
+   "why": "Names equal repayment as valid but sets pardon and reconciliation apart, with reward held elsewhere."
+  },
+  {
+   "id": "4:149",
+   "move": "broadens who this applies to",
+   "why": "Extends pardoning evil into ordinary conduct, paired with concealing or revealing good."
+  },
+  {
+   "id": "42:43",
+   "move": "names the strength it takes",
+   "why": "Calls enduring and forgiving together a matter of real resolve, not weakness."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "22:60",
+   "note": "about retaliation after repeated wronging, closer to justice than forgiveness itself"
+  },
+  {
+   "id": "5:39",
+   "note": "about a wrongdoer's own repentance being accepted, not about forgiving another person"
+  },
+  {
+   "id": "3:136",
+   "note": "describes reward for the righteous generally, not specifically the act of forgiving someone"
+  }
+ ],
+ "confidence": 4
+}

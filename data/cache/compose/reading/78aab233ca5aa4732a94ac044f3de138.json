@@ -1,0 +1,40 @@
+{
+ "reading": "Feeling lost isn't new. One passage remembers a moment of being unguided before being guided. Another is a simple trust: the one who made me will guide me. A third says just call out, quietly, honestly. And the last promises that those who hold steady end up untouched by grief.",
+ "passages": [
+  {
+   "id": "93:6-8",
+   "move": "Names the lost feeling directly",
+   "why": "States plainly that being unguided was once true and then changed, without explaining it away."
+  },
+  {
+   "id": "43:27",
+   "move": "A personal statement of trust",
+   "why": "Short, first-person confidence that the one who made you will guide you."
+  },
+  {
+   "id": "7:55",
+   "move": "Turns feeling into action",
+   "why": "Gives a concrete, quiet thing to do with the lostness instead of just sitting in it."
+  },
+  {
+   "id": "39:61",
+   "move": "Places the feeling inside a promise",
+   "why": "Closes with what steadiness leads to, so the lost feeling isn't the end of the story."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "16:9",
+   "note": "About God's role in guidance generally, not about the feeling of being lost."
+  },
+  {
+   "id": "10:35",
+   "note": "An argument against false gods, not something that speaks to a personal state."
+  },
+  {
+   "id": "2:142",
+   "note": "About a specific historical dispute over prayer direction, not general guidance."
+  }
+ ],
+ "confidence": 3
+}

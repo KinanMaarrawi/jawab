@@ -1,0 +1,337 @@
+@import "tailwindcss";
+
+/* Jawab — جواب
+   Two palettes, both designed rather than inverted: parchment (a page in daylight) and
+   lacquer (a dark panel with gilt). The accent is the only saturated colour in either;
+   everything else is ink on ground at varying strength. */
+
+:root[data-theme="light"] {
+  --ground: #ddd6c8; /* outside the frame */
+  --paper: #f4eee2;
+  --paper-raised: #fbf7ee; /* the reading panel, lifted off the page */
+  --panel: #e9e1d2; /* the "how it fits together" column */
+
+  --ink: #1f160f;
+  --ink-strong: #382718;
+  --ink-soft: rgba(31, 22, 15, 0.74);
+  --ink-faint: rgba(31, 22, 15, 0.62);
+
+  --rule: rgba(31, 22, 15, 0.34);
+  --rule-soft: rgba(31, 22, 15, 0.18);
+  --hatch: rgba(59, 42, 29, 0.06);
+
+  --accent: #8a5a34;
+  --accent-deep: #5e3c21;
+  --accent-quiet: #6b4b32;
+  --accent-wash: rgba(138, 90, 52, 0.07);
+
+  --meccan: #8a5a34;
+  --medinan: #4a6152;
+
+}
+
+:root[data-theme="dark"] {
+  --ground: #14100d;
+  --paper: #1c1511;
+  --paper-raised: #241b16;
+  --panel: #221a15;
+
+  --ink: #f2e9d9;
+  --ink-strong: #faf4e8;
+  --ink-soft: rgba(242, 233, 217, 0.78);
+  --ink-faint: rgba(242, 233, 217, 0.62);
+
+  --rule: rgba(244, 238, 226, 0.24);
+  --rule-soft: rgba(244, 238, 226, 0.14);
+  --hatch: rgba(244, 238, 226, 0.05);
+
+  --accent: #d3a06a;
+  --accent-deep: #e0b483;
+  --accent-quiet: #c79a68;
+  --accent-wash: rgba(211, 160, 106, 0.09);
+
+  --meccan: #d3a06a;
+  --medinan: #8fb3a0;
+
+}
+
+@theme inline {
+  --color-ground: var(--ground);
+  --color-paper: var(--paper);
+  --color-raised: var(--paper-raised);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-ink-strong: var(--ink-strong);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-rule: var(--rule);
+  --color-rule-soft: var(--rule-soft);
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --color-accent-quiet: var(--accent-quiet);
+  --color-accent-wash: var(--accent-wash);
+  --color-meccan: var(--meccan);
+  --color-medinan: var(--medinan);
+
+  /* Expo-out: almost all the distance is covered in the first third, then it settles. Reads as
+     the interface reacting to you rather than easing politely into place. --ease-back overshoots
+     slightly and is for things that pop (nodes, presses, arrows). */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 110ms;
+  --dur-base: 190ms;
+  --dur-slow: 360ms;
+
+  /* Latin first, then the Arabic UI face: the browser falls through per glyph, so one stack
+     serves both scripts and Arabic never lands on whatever the machine happens to have. */
+  --font-sans: "Schibsted Grotesk", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-kufi: "Reem Kufi", "Schibsted Grotesk", "IBM Plex Sans Arabic", ui-sans-serif, sans-serif;
+  --font-arabic: "Scheherazade New", "Amiri", serif;
+}
+
+html {
+  background: var(--ground);
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Reem Kufi carries every reference, theme name and count: it is the labelling voice,
+   distinct from both the reading English and the Quranic Arabic. */
+.kufi {
+  font-family: var(--font-kufi);
+  font-feature-settings: "kern";
+}
+
+/* Section headers: small, letterspaced, lowercase. Never bold, never a big heading. */
+.sh {
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  text-align: right;
+  line-height: 1.95; /* naskh needs far more leading than Latin type */
+  font-variant-ligatures: common-ligatures;
+}
+
+/* The frame: a hairline box on the ground, with a hard offset rather than a soft shadow.
+   No border radius anywhere — the design is drawn with rules, not cards. */
+.frame {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+/* 45-degree lattice, barely visible: it gives the ground a weave instead of flat colour. */
+.hatch::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    repeating-linear-gradient(45deg, var(--hatch) 0 1px, transparent 1px 36px),
+    repeating-linear-gradient(-45deg, var(--hatch) 0 1px, transparent 1px 36px);
+}
+
+/* A 12-pointed star, the mark. Drawn as a clip-path so it needs no asset and inherits colour. */
+.star {
+  clip-path: polygon(
+    50% 0,
+    61.7% 27.6%,
+    93.3% 25%,
+    72.4% 50%,
+    93.3% 75%,
+    61.7% 72.4%,
+    50% 100%,
+    38.3% 72.4%,
+    6.7% 75%,
+    27.6% 50%,
+    6.7% 25%,
+    38.3% 27.6%
+  );
+}
+
+.lozenge {
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+
+@layer base {
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  /* The ask field is already underlined; a second box around it reads as an error state. */
+  input[type="search"]:focus-visible {
+    outline: none;
+  }
+
+  ::selection {
+    background: var(--accent-wash);
+  }
+
+  /* Search inputs get a native cancel button that ignores the palette entirely. */
+  input[type="search"]::-webkit-search-cancel-button {
+    appearance: none;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* A band travelling under a hairline. Deliberately not a progress bar — the wait is one
+   request of unknown length, and a filling percentage would be inventing information.
+
+   `transform` is physical, but the bar's resting position is not: as a one-third-width block it
+   sits at the inline start, which is the LEFT edge in English and the RIGHT edge in Arabic. One
+   set of keyframes therefore cannot serve both — under RTL the LTR version starts the bar already
+   a third of the way across and throws it off the right edge almost immediately. */
+@keyframes sweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+@keyframes sweep-rtl {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-300%);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes ellipsis {
+  0% {
+    content: "";
+  }
+  25% {
+    content: ".";
+  }
+  50% {
+    content: "..";
+  }
+  75%,
+  100% {
+    content: "...";
+  }
+}
+
+.rise {
+  animation: rise var(--dur-slow) var(--ease) both;
+}
+
+.fade-in {
+  animation: fade-in var(--dur-slow) var(--ease) both;
+}
+
+.sweep {
+  animation: sweep 1.15s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+}
+
+[dir="rtl"] .sweep {
+  animation-name: sweep-rtl;
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--rule-soft) 0%,
+    color-mix(in oklab, var(--rule-soft) 40%, transparent) 50%,
+    var(--rule-soft) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.8s linear infinite;
+}
+
+.ellipsis::after {
+  content: "...";
+  animation: ellipsis 1.4s steps(1) infinite;
+}
+
+/* Arrows point toward the inline end, so they mirror; the hover nudge has to mirror with them,
+   which means composing with the flip rather than replacing it. */
+.arrow {
+  display: inline-block;
+  transition: transform var(--dur-base) var(--ease-back);
+}
+
+[dir="rtl"] .arrow {
+  transform: scaleX(-1);
+}
+
+.group:hover .arrow {
+  transform: translateX(4px);
+}
+
+[dir="rtl"] .group:hover .arrow {
+  transform: scaleX(-1) translateX(4px);
+}
+
+/* Back arrows lean the other way. */
+.group:hover .arrow-back {
+  transform: translateX(-4px);
+}
+
+[dir="rtl"] .group:hover .arrow-back {
+  transform: scaleX(-1) translateX(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

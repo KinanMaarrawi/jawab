@@ -1,0 +1,40 @@
+{
+ "reading": "Hardship doesn't get resolved so much as accompanied — ease is named right alongside it, not after it. Patience is offered as something to lean on, paired with prayer, and promised company: Allah is with those who endure. Testing comes with fear, hunger, and loss, but it comes with good news attached. Even that patience isn't self-generated — it's held, not built.",
+ "passages": [
+  {
+   "id": "94:5-6",
+   "move": "Names hardship and ease together",
+   "why": "It states plainly that ease sits with hardship, not waiting somewhere after it."
+  },
+  {
+   "id": "2:153",
+   "move": "Offers patience as something to use",
+   "why": "It frames patience as a resource to seek help through, paired with prayer, and promises presence."
+  },
+  {
+   "id": "2:155",
+   "move": "Names what the test actually is",
+   "why": "It lists concrete losses — fear, hunger, property, life — and attaches good news to enduring them."
+  },
+  {
+   "id": "16:126-127",
+   "move": "Locates the source of patience",
+   "why": "It says patience itself only comes through Allah, reframing endurance as sustained rather than willed alone."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "70:5",
+   "note": "A command to endure beautifully, but too brief and unspecific to stand alone in the sequence."
+  },
+  {
+   "id": "46:35",
+   "note": "Points to the patience of past messengers, which shifts focus to precedent rather than the feeling itself."
+  },
+  {
+   "id": "11:10-11",
+   "note": "About the instability of ease after adversity rather than patience during hardship."
+  }
+ ],
+ "confidence": 4
+}

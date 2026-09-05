@@ -1,0 +1,40 @@
+{
+ "reading": "Worry about the future often means bracing for something you can't control. These passages name that limit directly: nothing reaches you except what's already set, hardship and ease come paired, and provision arrives from places you never planned for. The future isn't yours to arrange, only to meet.",
+ "passages": [
+  {
+   "id": "9:51",
+   "move": "Names the limit of control",
+   "why": "States plainly that nothing befalls a person except what has already been destined, cutting off the spiral of what-if."
+  },
+  {
+   "id": "94:5-6",
+   "move": "Reframes hardship's timing",
+   "why": "Says ease comes with hardship, not after it, which answers the fear that things will only get worse first."
+  },
+  {
+   "id": "65:3",
+   "move": "Names unpredictable provision",
+   "why": "Describes provision arriving from unimagined sources, directly addressing worry about how the future will work out."
+  },
+  {
+   "id": "23:62",
+   "move": "Sets a limit on what's demanded",
+   "why": "States that no soul is asked to carry more than it can bear, which caps the size of what worry expects of you."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "64:13",
+   "note": "Repeats the trust formula from 9:51 without adding a new angle on the future specifically."
+  },
+  {
+   "id": "3:194",
+   "note": "A prayer asking for a promised outcome, more about petition than about the anxiety of not knowing."
+  },
+  {
+   "id": "2:45",
+   "note": "Points to patience and prayer as a resource but doesn't speak to the future directly."
+  }
+ ],
+ "confidence": 4
+}

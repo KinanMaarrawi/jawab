@@ -1,0 +1,40 @@
+{
+ "reading": "Trust starts with who God is: the only one there is. Moses tells his people that trust follows naturally from belief. Abraham's people say it plainly too — why wouldn't we trust, when we've already been guided, even while others harm us? And the promise: whoever trusts is given enough, provision from places they never expected.",
+ "passages": [
+  {
+   "id": "64:13",
+   "move": "States the ground for trust",
+   "why": "Trust is tied directly to there being no god but Him, before anything else is said."
+  },
+  {
+   "id": "10:84",
+   "move": "Trust as the shape of belief",
+   "why": "Moses names trust as what naturally follows from believing and submitting, not a separate step."
+  },
+  {
+   "id": "14:12",
+   "move": "Trust alongside patience under harm",
+   "why": "Shows trust holding steady even while enduring hostility, grounded in having already been guided."
+  },
+  {
+   "id": "65:3",
+   "move": "Names the promise trust carries",
+   "why": "States plainly what trusting brings: sufficiency and provision from unexpected sources."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "33:48",
+   "note": "Very close in content to 14:12 — trust paired with overlooking harm — but redundant alongside it."
+  },
+  {
+   "id": "3:160",
+   "note": "Trust framed inside a battle context about help and defeat, more situational than general."
+  },
+  {
+   "id": "27:79",
+   "note": "Trust addressed narrowly to one figure standing on 'clear truth,' not a general description."
+  }
+ ],
+ "confidence": 4
+}

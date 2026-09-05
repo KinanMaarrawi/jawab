@@ -1,0 +1,24 @@
+
+.api.log
+
+# The index IS committed, so a clone runs immediately: quran_clean.csv, embeddings.npy,
+# embedding_ids.json and clusters.json, about 30 MB. Only the raw download is excluded —
+# 02_clean_data.py regenerates the clean file from it, and nothing downstream reads it.
+data/quran_dataset.csv
+.pip-tmp/
+*.pyc
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.shots/
+.venv/
+web/dist/
+.web.log
+web/node_modules/
+.env
+
+# Local spend accounting, not shared state. The composed-answer cache beside it IS worth
+# committing: it makes common questions free on a fresh deploy.
+data/cache/spend.json
+data/cache/*.npy
+data/cache/axe.min.js

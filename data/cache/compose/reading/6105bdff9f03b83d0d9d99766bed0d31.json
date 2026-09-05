@@ -1,0 +1,40 @@
+{
+ "reading": "Hardship is named as a test, not a punishment—loss, fear, hunger are all part of it. But the promise is direct: with hardship comes ease, not after it, alongside it. Patience is paired with prayer as a way to hold steady, and Allah is described as being with those who endure.",
+ "passages": [
+  {
+   "id": "2:155",
+   "move": "Names the test itself",
+   "why": "Lists the actual forms hardship takes—fear, hunger, loss—before offering any comfort, grounding the rest."
+  },
+  {
+   "id": "94:5-6",
+   "move": "Reframes hardship as paired with ease",
+   "why": "States plainly that ease comes with hardship, not after it, repeated for emphasis."
+  },
+  {
+   "id": "2:153",
+   "move": "Gives a method, not just a promise",
+   "why": "Names patience and prayer as things to lean on and adds that Allah is with the patient."
+  },
+  {
+   "id": "13:22",
+   "move": "Shows what patience looks like lived out",
+   "why": "Describes patience alongside prayer, giving, and answering evil with good as a sustained way of being."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "70:5",
+   "note": "Addressed specifically to the Prophet about denial from opponents, narrower than general hardship."
+  },
+  {
+   "id": "46:35",
+   "note": "Compares patience to that of specific prior messengers, more about historical scale than the felt experience of hardship."
+  },
+  {
+   "id": "18:68",
+   "note": "About patience with things beyond one's knowledge, a different angle—epistemic limits rather than suffering."
+  }
+ ],
+ "confidence": 4
+}

@@ -1,0 +1,40 @@
+{
+ "reading": "Fear, hunger, and loss are named directly, not hidden. Then comes a promise that hardship is never the whole story—ease sits right beside it, twice repeated for emphasis. Provision can arrive from places never counted on, if trust is placed rightly. And when others turn away, one line remains: God is enough.",
+ "passages": [
+  {
+   "id": "2:155",
+   "move": "Names the test itself",
+   "why": "States plainly that fear, hunger, and loss are things people will be tested with, without softening it."
+  },
+  {
+   "id": "94:5-6",
+   "move": "Pairs hardship with ease",
+   "why": "Repeats the promise twice, placing ease not after hardship but alongside it."
+  },
+  {
+   "id": "65:3",
+   "move": "Reframes where help comes from",
+   "why": "Shows provision arriving from unexpected sources, tied to trust rather than calculation."
+  },
+  {
+   "id": "9:129",
+   "move": "Closes on sufficiency",
+   "why": "Ends the sequence with a single declaration of trust standing in place of worry."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "4:28",
+   "note": "About human weakness in general, not specifically about facing hardship or fear."
+  },
+  {
+   "id": "57:23-24",
+   "note": "Focused on not grieving over loss or boasting over gain, a different angle than trust in provision."
+  },
+  {
+   "id": "65:7",
+   "note": "Ties ease to charity obligations, narrower than the general promise of relief."
+  }
+ ],
+ "confidence": 2
+}

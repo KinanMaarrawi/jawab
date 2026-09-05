@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jawab — جواب</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500&family=Reem+Kufi:wght@400;500&family=Scheherazade+New:wght@400&family=Schibsted+Grotesk:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Set the palette AND the direction before first paint, so there is no flash of the
+      // wrong scheme and no reflow from ltr to rtl. Arabic is the default.
+      (function () {
+        var el = document.documentElement;
+        try {
+          var t = localStorage.getItem("theme");
+          if (t !== "light" && t !== "dark") {
+            t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          el.dataset.theme = t;
+          var l = localStorage.getItem("lang") === "en" ? "en" : "ar";
+          el.lang = l;
+          el.dir = l === "ar" ? "rtl" : "ltr";
+        } catch (e) {
+          el.dataset.theme = "light";
+          el.lang = "ar";
+          el.dir = "rtl";
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+{
+ "reading": "Forgiveness starts as a quality to hold on to, not a feeling to force: controlling anger, pardoning people even in hardship. It's reframed as a trade — the reward for pardoning stays with God, not with getting even. Holding onto it takes patience, called a real strength. And it can be extended even to those who caused real harm.",
+ "passages": [
+  {
+   "id": "3:134",
+   "move": "names the quality itself",
+   "why": "Introduces pardoning others as something practiced alongside controlling anger, not a single act."
+  },
+  {
+   "id": "42:40",
+   "move": "reframes the reward",
+   "why": "Shifts the payoff for pardoning away from settling scores and places it with God instead."
+  },
+  {
+   "id": "42:43",
+   "move": "names the difficulty honestly",
+   "why": "Calls forgiving after patience a hard-won resolve, not something easy or automatic."
+  },
+  {
+   "id": "3:159",
+   "move": "shows it toward those who hurt you",
+   "why": "Gives a concrete case of pardoning people who caused real harm, paired with continuing to work with them."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "5:39",
+   "note": "About being forgiven after your own wrongdoing, not about forgiving someone else."
+  },
+  {
+   "id": "4:149",
+   "note": "General statement on pardoning evil, but too broad and repeats the idea already covered in 3:134."
+  },
+  {
+   "id": "9:15",
+   "note": "Describes rage being removed from hearts, but framed as God's action on believers rather than a human act of forgiving."
+  }
+ ],
+ "confidence": 4
+}

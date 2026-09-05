@@ -1,0 +1,40 @@
+{
+ "reading": "Worry about what's coming is named directly here, not brushed aside. Hardship and ease are described as bound together, not sequential — the ease is already there with the difficulty. Provision is promised from places you'd never think to look. And trust becomes the answer to a future you can't control.",
+ "passages": [
+  {
+   "id": "94:5-6",
+   "move": "Names the pattern of hardship and ease",
+   "why": "States plainly that ease comes with hardship, not after a long wait for it."
+  },
+  {
+   "id": "65:3",
+   "move": "Reframes the unknown future as provided for",
+   "why": "Names provision from unexpected sources as the direct answer to uncertainty about what's ahead."
+  },
+  {
+   "id": "64:13",
+   "move": "Places trust as the response",
+   "why": "Turns the worry outward, naming trust in Allah as the fitting response to things beyond one's control."
+  },
+  {
+   "id": "9:129",
+   "move": "Gives a concrete line to hold onto",
+   "why": "Offers a specific phrase of sufficiency and trust when things turn away from what was hoped."
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "41:30",
+   "note": "Consolation aimed at the steadfast in general, more about final outcome than ongoing worry."
+  },
+  {
+   "id": "46:13",
+   "note": "Very close in wording to 41:30, would repeat the same idea rather than add a new step."
+  },
+  {
+   "id": "20:46",
+   "note": "Reassurance addressed to Moses and Aaron specifically, not a general framing of future worry."
+  }
+ ],
+ "confidence": 4
+}
