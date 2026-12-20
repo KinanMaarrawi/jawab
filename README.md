@@ -140,6 +140,17 @@ verses — so 24 are retrieved and Claude keeps the five with a nameable link.
 
 ---
 
+## Tech stack
+
+| Part | Tools |
+|---|---|
+| Index and pipeline | Python, pandas, sentence-transformers (`multilingual-e5-large`), UMAP, HDBSCAN, scikit-learn |
+| API | FastAPI, uvicorn, Anthropic SDK (Claude) for the optional composed readings |
+| Web | React 18, TypeScript, Vite, Tailwind CSS v4, Arabic and English with full RTL |
+| Checks | pytest, axe-core accessibility audit, scripted screenshots |
+
+---
+
 ## Running it
 
 ```bash
@@ -246,3 +257,17 @@ and the reading, the per-passage notes and the trail links at the time you ask.
 
 **Typefaces.** Scheherazade New for Quranic Arabic, IBM Plex Sans Arabic for Arabic interface text,
 Reem Kufi for labels, Schibsted Grotesk for English.
+
+---
+
+## Status
+
+Working locally: the index and themes are committed, so a clone runs straight away. There is no public deployment, because the backend keeps a 2.2 GB model in memory (see Limitations).
+
+<!-- TODO(Kinan): if you deploy it, add the live link here and in the repo's website field. -->
+
+## Licence
+
+The code is released under the [MIT licence](LICENSE).
+
+The MIT licence does not cover the Quranic text and translation in `data/`. They come from [`malekverse/quran-dataset`](https://github.com/malekverse/quran-dataset) (CC BY 4.0), and the English translation, *The Clear Quran* by Dr. Mustafa Khattab, stays under its own terms.
